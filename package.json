@@ -1,0 +1,21 @@
+{
+  "name": "api_herois",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "cls && node server.js"
+  },
+  "keywords": [
+    "Bruxos",
+    "Node"
+  ],
+  "author": "Jhonatan Henrique Favoreto",
+  "license": "MIT",
+  "description": "Projeto de API com Heróis",
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
